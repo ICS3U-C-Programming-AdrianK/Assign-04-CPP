@@ -21,7 +21,7 @@ int main() {
         float decimal;
 
         // get the user number
-        std::cout << "Enter a positive number : ";
+        std::cout << "Enter a positive integer : ";
         std::cin >> userNumberStr;
 
         // set up a try catch statement
